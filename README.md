@@ -1,0 +1,2 @@
+# Nasdaq-bullish-
+Yes now
